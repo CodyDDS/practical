@@ -35,6 +35,11 @@ function setup() {
     document
         .getElementById('beginButton')
         .addEventListener('click', begin);
+        // the reveal button checks the visitor's guess
+   
+    document
+        .getElementById('guessButton')
+        .addEventListener('click', checkGuess);
 
     analyzer = new p5.Amplitude();
     analyzer.setInput(beat);
