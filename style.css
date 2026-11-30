@@ -96,3 +96,44 @@ h2 {
   color: purple;
   text-align: center;
 }
+
+/* OPENING SCREEN */
+
+body {
+  margin: 0;
+}
+
+#arrival {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #121212;
+  color: white;
+  text-align: center;
+}
+
+#arrival h1 {
+  font-size: 400%;
+  border-bottom: none;
+}
+
+#arrival p {
+  font-size: 150%;
+  color: #e0e0e0;
+}
+
+#beginButton {
+  font-size: 150%;
+  padding: 15px 40px;
+}
+
+#continueLink {
+  display: none;
+  margin-top: 20px;
+  font-size: 130%;
+}
+
+#continueLink:link, #continueLink:visited {
+  color: white;
+}
