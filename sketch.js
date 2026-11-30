@@ -1,6 +1,9 @@
 let beat, analyzer;
 let beatLow, beatMid, beatHigh;
 
+// the soundtrack for the opening screen
+let intro;
+
 // array to hold the rows from the csv file
 const rows = [];
 let totalYears = 0;
@@ -16,14 +19,22 @@ function preload() {
     beatMid = loadSound('beat_mid.wav');
     beatHigh = loadSound('beat_high.wav');
     beat = beatLow;
+    intro = loadSound('intro.mp3');
 }
 
 function setup() {
     let myCanvas = createCanvas(900, 550);
     myCanvas.parent('myContainer');
+
+    // the play button starts and stops the beat
     document
-    .getElementById('playButton')
-    .addEventListener('click', playPause);
+        .getElementById('playButton')
+        .addEventListener('click', playPause);
+
+    // the begin button starts the opening soundtrack
+    document
+        .getElementById('beginButton')
+        .addEventListener('click', begin);
 
     analyzer = new p5.Amplitude();
     analyzer.setInput(beat);
@@ -50,7 +61,21 @@ function setup() {
     });
 }
 
+// starts the opening soundtrack, hides the begin button and shows the continue link
+function begin() {
+    intro.loop();
+
+    document.getElementById('beginButton').style.display = 'none';
+    document.getElementById('continueLink').style.display = 'block';
+}
+
 function playPause() {
+
+    // stop the opening soundtrack so the two sounds don't overlap
+    if (intro.isPlaying()) {
+        intro.stop();
+    }
+
     if (beat.isPlaying()) {
         beat.stop();
     } else {
