@@ -171,3 +171,43 @@ body {
   text-align: center;
   font-size: 130%;
 }
+
+/* DARK THEME - goes last so it overrides the light colours above */
+
+body {
+  background-color: black;
+  color: #e0e0e0;
+}
+
+#content {
+  background: #121212;
+}
+
+h1, h2 {
+  color: plum;
+}
+
+h1 {
+  border-bottom: solid 2px plum;
+}
+
+#navigation {
+  border-top: solid 2px plum;
+  border-bottom: solid 2px plum;
+}
+
+a:link, a:visited, a:active, a:hover {
+  color: plum;
+}
+
+td {
+  border-bottom: 1px solid #333333;
+}
+
+tr:hover {
+  background: #333333;
+}
+
+#myContainer {
+  border: solid 2px plum;
+}
