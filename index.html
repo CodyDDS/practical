@@ -4,13 +4,6 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The Decline</title>
-        <div id='navigation'>
-    <ul>
-      <li><a href='/practical/index.html' class='current'>Home</a></li> |
-        <li><a href='/practical/feedback/index.html'>Feedback</a></li> |
-        <li><a href='/practical/About/index.html'>About</a></li>
-    </ul>
-</div>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.0/p5.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.0/addons/p5.sound.min.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
@@ -18,9 +11,24 @@
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
+        <div id="arrival">
+            <div>
+                <h1>The Decline</h1>
+                <p>Every dot is a person. Watch who disappears.</p>
+                <button id="beginButton">Begin</button>
+                <a href="#piece" id="continueLink">Continue to the data &darr;</a>
+            </div>
+        </div>
+        <div id='navigation'>
+            <ul>
+                <li><a href='/practical/index.html' class='current'>Home</a></li> |
+                <li><a href='/practical/feedback/index.html'>Feedback</a></li> |
+                <li><a href='/practical/About/index.html'>About</a></li>
+            </ul>
+        </div>
         <main>
             <div id="content">
-                <h1>The Decline</h1>
+                <h1 id="piece">The Decline</h1>
                 <p>Women in STEM education: starting vs finishing. Each grid has 100 dots, so every dot stands for 1 in every 100 students (1%).</p>
                 <p>The left grid shows enrollment: out of every 100 students starting a STEM course, the purple dots are women and the grey dots are men. The right grid shows the female graduation rate: out of every 100, the purple dots are the women who graduate.</p>
                 <p>The purple circles grow and shrink with each percentage, and the beat drops lower as the share of women falls. Press button to play/stop...</p>
@@ -42,5 +50,15 @@
                 <div id='myContainer'></div>
             </div>
         </main>
+        <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        </script>
     </body>
 </html>
