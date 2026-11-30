@@ -245,6 +245,25 @@ function findYear() {
     });
 }
 
+// compares the visitor's guess with the data (women are about 44 in every 100 students in this dataset)
+function checkGuess() {
+    let guess = cleanNumber(document.getElementById('guess').value);
+    let message = '';
+
+    if (guess > 44) {
+        message = `You guessed ${guess}. The data shows only about 44 in every 100.`;
+    }
+    else if (guess < 44) {
+        message = `You guessed ${guess}. The data shows about 44 in every 100.`;
+    }
+    else {
+        message = `You guessed ${guess}. That's right: about 44 in every 100.`;
+    }
+
+    document.getElementById('guessResult').innerHTML = message;
+    document.getElementById('toDataLink').style.display = 'block';
+}
+
 function cleanNumber(value) {
     return Number(
         String(value).replace(/[^0-9.-]/g, '')
