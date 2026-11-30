@@ -137,3 +137,37 @@ body {
 #continueLink:link, #continueLink:visited {
   color: white;
 }
+
+/* ENDING SCREEN */
+
+#ending {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #121212;
+  color: white;
+  text-align: center;
+}
+
+#ending h2 {
+  font-size: 300%;
+}
+
+#ending p {
+  font-size: 150%;
+  color: #e0e0e0;
+}
+
+#feedbackLink {
+  font-size: 150%;
+}
+
+#feedbackLink:link, #feedbackLink:visited {
+  color: white;
+}
+
+.nextLink {
+  text-align: center;
+  font-size: 130%;
+}
