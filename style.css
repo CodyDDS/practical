@@ -96,7 +96,47 @@ h2 {
   color: purple;
   text-align: center;
 }
+/* GUESS SECTION */
 
+#guessSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #121212;
+  color: white;
+  text-align: center;
+}
+
+#guessSection h2 {
+  font-size: 250%;
+}
+
+#guessSection p {
+  font-size: 150%;
+  color: #e0e0e0;
+}
+
+#guess {
+  font-size: 100%;
+  padding: 5px;
+  width: 80px;
+  text-align: center;
+}
+
+#guessResult {
+  height: 2em;
+  font-weight: bold;
+}
+
+#toDataLink {
+  display: none;
+  font-size: 130%;
+}
+
+#toDataLink:link, #toDataLink:visited {
+  color: white;
+}
 /* OPENING SCREEN */
 
 body {
