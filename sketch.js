@@ -153,7 +153,7 @@ function drawDots() {
 
     for (let i = 0; i < 100; i++) {
 
-        // women's dots first, then men's dots
+        // women's dots first, then dots for everyone else
         if (i < womenDots) {
             fill('purple');
             stroke('purple');
