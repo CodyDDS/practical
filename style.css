@@ -212,7 +212,7 @@ body {
   font-size: 130%;
 }
 
-/* DARK THEME - goes last so it overrides the light colours above */
+/ DARK THEME/
 
 body {
   background-color: black;
